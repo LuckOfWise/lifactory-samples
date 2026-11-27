@@ -1,9 +1,10 @@
 # lifactory 無料動作確認サンプル
 
-結婚式プロフィールブックを購入する前に、お使いのMacで編集とPDF書き出しを試せます。
+結婚式プロフィールブックの編集と、卓上サインの大きさを、購入前に無料で確認できます。
 
 - [LibreOffice Impress](#libreoffice-impress)
 - [Keynote](#keynote)
+- [卓上サインの実寸チェック](#卓上サインの実寸チェック)
 
 ## LibreOffice Impress
 
@@ -37,3 +38,15 @@ ZIPを展開して `lifactory-keynote-cover-test-v1.key` を開いてくださ�
 [8ページ・写真7枠のKeynote版をminneで見る](https://minne.com/items/46466070)
 
 サンプルはご自身の環境での動作確認にお使いいただけます。再配布や転売はご遠慮ください。
+
+## 卓上サインの実寸チェック
+
+A5とA6の大きさを比べるA4のPDFです。手元の額に収まるか、机に置く場所に余裕があるかを購入前に確認できます。
+
+[実寸チェックをダウンロード（PDF）](https://raw.githubusercontent.com/LuckOfWise/lifactory-samples/main/downloads/table-sign-size-check-v1.pdf)
+
+A4用紙に「実際のサイズ」または「100%」で印刷します。PDFにある線を定規で測り、50 mmであれば、確認したい枠を額や置き場所に当ててみてください。プリンターによる色や位置の違い、実物の額への適合はご自身の環境でお確かめください。
+
+[6種の卓上案内サインをminneで見る](https://minne.com/items/46598126)
+
+実寸チェックには寸法確認用の枠を収録しています。有料版には、受付やパンフレットなど6種類の完成デザインが入っています。

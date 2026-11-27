@@ -13,5 +13,28 @@
     "pages": 1,
     "paidProductUrl": "https://minne.com/items/46466070",
     "paidProductIncluded": false
+  },
+  "tableSignSizeCheck": {
+    "file": "downloads/table-sign-size-check-v1.pdf",
+    "bytes": 43258,
+    "sha256": "c92eeb4acec13ab2e68a3a892f9105404d8b24227e9d1832283bacab9d2d2a61",
+    "pages": 1,
+    "paperMm": [
+      210,
+      297
+    ],
+    "outlinesMm": [
+      [
+        148,
+        210
+      ],
+      [
+        105,
+        148
+      ]
+    ],
+    "calibrationMm": 50,
+    "paidProductUrl": "https://minne.com/items/46598126",
+    "paidProductIncluded": false
   }
 }
