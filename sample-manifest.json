@@ -5,5 +5,13 @@
   "pages": 1,
   "paidProductUrl": "https://minne.com/items/46597236",
   "paidProductIncluded": false,
-  "containsMacros": false
+  "containsMacros": false,
+  "keynoteSample": {
+    "file": "downloads/keynote-cover-test-v1.zip",
+    "sha256": "d54dc4be8c768ff5a9ca136ca34b6d81aca6dcf1a4080085091c710430c2a243",
+    "bytes": 891605,
+    "pages": 1,
+    "paidProductUrl": "https://minne.com/items/46466070",
+    "paidProductIncluded": false
+  }
 }
