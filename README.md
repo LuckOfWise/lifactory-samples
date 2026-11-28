@@ -2,9 +2,15 @@
 
 結婚式プロフィールブックの編集と、卓上サインの大きさを、購入前に無料で確認できます。
 
-- [LibreOffice Impress](#libreoffice-impress)
-- [Keynote](#keynote)
+- [結婚式プロフィールブック2種の選び方](#結婚式プロフィールブック2種の選び方)
 - [卓上サインの実寸チェック](#卓上サインの実寸チェック)
+
+## 結婚式プロフィールブック2種の選び方
+
+どちらもMacで文章と写真7枠を差し替えて、8ページの冊子を作るテンプレートです。お使いの編集ソフトに合うサンプルで、文字・写真の差し替えとPDF出力をお試しください。
+
+- **Mac版Keynoteを使う方** — 編集用の `.key` と日本語ガイドが入っています。確認した環境では追加フォントは不要です。[無料サンプルの使い方](#keynote) · [2,000円のKeynote版をminneで見る](https://minne.com/items/46466070)
+- **Mac版LibreOffice Impressを使う方** — 編集用の `.odp`、見本PDF、日本語ガイドとフォントが入っています。アプリとフォントをインストールできる環境が必要です。[無料サンプルの使い方](#libreoffice-impress) · [800円のLibreOffice版をminneで見る](https://minne.com/items/46597236)
 
 ## LibreOffice Impress
 
