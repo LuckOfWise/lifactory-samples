@@ -3,7 +3,7 @@
 結婚式プロフィールブックの編集と、卓上サインの大きさを、購入前に無料で確認できます。
 
 - [結婚式プロフィールブック2種の選び方](#結婚式プロフィールブック2種の選び方)
-- [卓上サインの実寸チェック](#卓上サインの実寸チェック)
+- [卓上サインの実寸PDF（無料）](https://raw.githubusercontent.com/LuckOfWise/lifactory-samples/main/downloads/table-sign-size-check-v1.pdf)。A4用紙に「実際のサイズ」または「100%」で印刷します。
 
 <details>
 <summary>minneで購入・ダウンロードする方法</summary>
