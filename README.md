@@ -5,7 +5,7 @@
 - [結婚式プロフィールブック2種の選び方](#結婚式プロフィールブック2種の選び方)
 - [卓上サインの実寸PDF（無料）](https://raw.githubusercontent.com/LuckOfWise/lifactory-samples/main/downloads/table-sign-size-check-v1.pdf)。A4用紙に「実際のサイズ」または「100%」で印刷します。
 
-式場を選んでいる方には、[式場見学の見積もり比較シート（500円）](https://minne.com/items/46595636)もあります。3会場までの見積もりと次の確認事項を、印刷したA4のシートに手書きで整理できます（PDF6ページ）。
+[式場見学の比較シート（500円）](https://minne.com/items/46595636)では、3会場までの見積もりと次の確認事項を、印刷したA4のシートに手書きで整理できます（PDF6ページ）。
 
 <details>
 <summary>minneで購入・ダウンロードする方法</summary>
@@ -23,8 +23,10 @@
 
 どちらもMacで文章と写真7枠を差し替えて、8ページの冊子を作るテンプレートです。お使いの編集ソフトに合うサンプルで、文字・写真の差し替えとPDF出力をお試しください。
 
-- **Mac版Keynoteを使う方** — 編集用の `.key` と日本語ガイドが入っています。確認した環境では追加フォントは不要です。[無料サンプルの使い方](#keynote) · [2,000円のKeynote版をminneで見る](https://minne.com/items/46466070)
-- **Mac版LibreOffice Impressを使う方** — 編集用の `.odp`、見本PDF、日本語ガイドとフォントが入っています。アプリとフォントをインストールできる環境が必要です。[無料サンプルの使い方](#libreoffice-impress) · [800円のLibreOffice版をminneで見る](https://minne.com/items/46597236)
+- **Mac版Keynoteを使う方** — 編集用の `.key` と日本語ガイドが入っています。確認した環境では追加フォントは不要です。[無料サンプルの使い方](#keynote)
+  - [minneでKeynote版を見る](https://minne.com/items/46466070)（2,000円）
+- **Mac版LibreOffice Impressを使う方** — 編集用の `.odp`、見本PDF、日本語ガイドとフォントが入っています。アプリとフォントをインストールできる環境が必要です。[無料サンプルの使い方](#libreoffice-impress)
+  - [minneでImpress版を見る](https://minne.com/items/46597236)（800円）
 
 ## LibreOffice Impress
 
@@ -39,7 +41,7 @@ Mac版LibreOffice Impress用の、結婚式プロフィールブックの表紙1
 
 文字枠を選びF2で編集し、写真枠を右クリックしてReplace…（置換）を試してください。保存して開き直し、PDFも確認してください。詳しい手順はZIP内のSTART_HERE.txtにあります。
 
-[Impress版（800円）をminneで見る](https://minne.com/items/46597236)
+[minneでImpress版を見る](https://minne.com/items/46597236)（800円）
 
 購入・決済はminneの作品ページ内で行います。このリポジトリには有料版の全ページは含まれません。
 
@@ -55,7 +57,7 @@ ZIPを展開して `lifactory-keynote-cover-test-v1.key` を開いてくださ�
 
 動作確認環境はMac版Keynote 14.5です。スマートフォン、iPad、Web版Keynote、Windows、PowerPointでの動作と、実物の印刷・製本は未確認です。無料サンプルの取得に会員登録や支払いは必要ありません。
 
-[Keynote版（2,000円）をminneで見る](https://minne.com/items/46466070)
+[minneでKeynote版を見る](https://minne.com/items/46466070)（2,000円）
 
 サンプルはご自身の環境での動作確認にお使いいただけます。再配布や転売はご遠慮ください。
 
@@ -67,6 +69,6 @@ A5とA6の大きさを比べるA4のPDFです。手元の額に収まるか、�
 
 A4用紙に「実際のサイズ」または「100%」で印刷します。PDFにある線を定規で測り、50 mmであれば、確認したい枠を額や置き場所に当ててみてください。プリンターによる色や位置の違い、実物の額への適合はご自身の環境でお確かめください。
 
-[6種の卓上案内サインをminneで見る](https://minne.com/items/46598126)
+[minneで卓上サイン6種を見る](https://minne.com/items/46598126)
 
 実寸チェックには寸法確認用の枠を収録しています。有料版には、受付やパンフレットなど6種類の完成デザインが入っています。
