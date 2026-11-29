@@ -39,7 +39,7 @@ Mac版LibreOffice Impress用の、結婚式プロフィールブックの表紙1
 
 文字枠を選びF2で編集し、写真枠を右クリックしてReplace…（置換）を試してください。保存して開き直し、PDFも確認してください。詳しい手順はZIP内のSTART_HERE.txtにあります。
 
-[8ページ・写真7枠の800円版をminneで見る](https://minne.com/items/46597236)
+[Impress版（800円）をminneで見る](https://minne.com/items/46597236)
 
 購入・決済はminneの作品ページ内で行います。このリポジトリには有料版の全ページは含まれません。
 
@@ -55,7 +55,7 @@ ZIPを展開して `lifactory-keynote-cover-test-v1.key` を開いてくださ�
 
 動作確認環境はMac版Keynote 14.5です。スマートフォン、iPad、Web版Keynote、Windows、PowerPointでの動作と、実物の印刷・製本は未確認です。無料サンプルの取得に会員登録や支払いは必要ありません。
 
-[8ページ・写真7枠のKeynote版をminneで見る](https://minne.com/items/46466070)
+[Keynote版（2,000円）をminneで見る](https://minne.com/items/46466070)
 
 サンプルはご自身の環境での動作確認にお使いいただけます。再配布や転売はご遠慮ください。
 
