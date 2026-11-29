@@ -36,5 +36,18 @@
     "calibrationMm": 50,
     "paidProductUrl": "https://minne.com/items/46598126",
     "paidProductIncluded": false
+  },
+  "venueQuoteSample": {
+    "file": "downloads/venue-quote-sample-v1.pdf",
+    "bytes": 39907,
+    "sha256": "83d8b141a07aadd369b090b1d7ed8fd79432fc1f1b27162153d868f606d89a61",
+    "pages": 1,
+    "paperMm": [
+      210,
+      297
+    ],
+    "calibrationMm": 50,
+    "paidProductUrl": "https://minne.com/items/46595636",
+    "paidProductIncluded": false
   }
 }
