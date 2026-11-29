@@ -24,9 +24,9 @@
 どちらもMacで文章と写真7枠を差し替えて、8ページの冊子を作るテンプレートです。お使いの編集ソフトに合うサンプルで、文字・写真の差し替えとPDF出力をお試しください。
 
 - **Mac版Keynoteを使う方** — 編集用の `.key` と日本語ガイドが入っています。確認した環境では追加フォントは不要です。[無料サンプルの使い方](#keynote)
-  - [minneでKeynote版を見る](https://minne.com/items/46466070)（2,000円）
+  - [Keynote版をminneで](https://minne.com/items/46466070)（2,000円）
 - **Mac版LibreOffice Impressを使う方** — 編集用の `.odp`、見本PDF、日本語ガイドとフォントが入っています。アプリとフォントをインストールできる環境が必要です。[無料サンプルの使い方](#libreoffice-impress)
-  - [minneでImpress版を見る](https://minne.com/items/46597236)（800円）
+  - [Impress版をminneで](https://minne.com/items/46597236)（800円）
 
 ## LibreOffice Impress
 
