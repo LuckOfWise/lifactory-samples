@@ -49,5 +49,28 @@
     "calibrationMm": 50,
     "paidProductUrl": "https://minne.com/items/46595636",
     "paidProductIncluded": false
+  },
+  "cafePaperPrintTest": {
+    "file": "downloads/cafe-paper-print-test-v1.pdf",
+    "bytes": 129129,
+    "sha256": "027d3e36d348bf4acce8f4e1258834f8a3b273d9c9d3a311d7a8b5d32195b27c",
+    "pages": 1,
+    "paperMm": [
+      210,
+      297
+    ],
+    "calibrationMm": 50,
+    "previewCropsPx": [
+      [
+        1772,
+        610
+      ],
+      [
+        1772,
+        610
+      ]
+    ],
+    "paidProductUrl": "https://minne.com/items/46605965",
+    "paidProductIncluded": false
   }
 }

@@ -1,12 +1,16 @@
 # lifactory 無料動作確認サンプル
 
-プロフィールブックの編集、卓上サインの大きさ、式場見学の比較欄を、購入前に無料で試せます。
+プロフィールブックの編集、卓上サインの大きさ、式場見学の比較欄、喫茶柄の印刷を、購入前に無料で試せます。
 
 - [結婚式プロフィールブック2種の選び方](#結婚式プロフィールブック2種の選び方)
 - [卓上サインの実寸PDF（無料）](https://raw.githubusercontent.com/LuckOfWise/lifactory-samples/main/downloads/table-sign-size-check-v1.pdf)。A4用紙に「実際のサイズ」または「100%」で印刷します。
 - [式場見学の無料PDF](https://raw.githubusercontent.com/LuckOfWise/lifactory-samples/main/downloads/venue-quote-sample-v1.pdf)。A4に100%で印刷し、3会場分の見積総額・人数など4項目の記入欄を試せます。
 
 [式場見学の比較シート（500円）](https://minne.com/items/46595636)では、3会場までの見積もりと次の確認事項を、印刷したA4のシートに手書きで整理できます（PDF6ページ）。
+
+## 喫茶柄の試し刷り
+
+[無料の試し刷りPDF](https://raw.githubusercontent.com/LuckOfWise/lifactory-samples/main/downloads/cafe-paper-print-test-v1.pdf)をA4縦・100%で印刷すると、カップ柄の色と、コーヒー豆柄を並べた境目を確認できます。倍率は見本の50 mmの線を定規で測ります。
 
 [喫茶柄のデジタル素材](https://minne.com/items/46605965)（400円）は、カップやコーヒー豆などの4柄です。そのまま配置するならPNG、対応ソフトで色や大きさを変えるならSVGが使えます。印刷した包装紙やカードを販売する場合の利用範囲は作品ページで確認できます。
 
